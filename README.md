@@ -2,9 +2,9 @@
 
 <!--START:BANNER-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=726bbe6d" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=4603bf3e" />
-  <img src="./assets/banner-dark.svg?v=726bbe6d" alt="Srun Sochettra" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=00738ef7" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=e590277d" />
+  <img src="./assets/banner-dark.svg?v=00738ef7" alt="Srun Sochettra" width="100%" />
 </picture>
 <!--END:BANNER-->
 
@@ -18,7 +18,7 @@
 
 <details>
 <summary>&nbsp;<b>WORK</b>&nbsp; <!--START:WORK_PREVIEW-->
-<sub>last commit → srun-sochettra.github.io · TypeScript · 19d ago</sub>
+<sub>last commit → srun-sochettra.github.io · TypeScript · 20d ago</sub>
 <!--END:WORK_PREVIEW--></summary>
 <br />
 
@@ -38,7 +38,7 @@
 
 <details>
 <summary>&nbsp;<b>STATS</b>&nbsp; <!--START:STATS_PREVIEW-->
-<sub>1,050 commits · past year</sub>
+<sub>1,044 commits · past year</sub>
 <!--END:STATS_PREVIEW--></summary>
 <br />
 
