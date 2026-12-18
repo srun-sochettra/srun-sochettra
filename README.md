@@ -2,9 +2,9 @@
 
 <!--START:BANNER-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=86f49355" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=d77a4479" />
-  <img src="./assets/banner-dark.svg?v=86f49355" alt="Srun Sochettra" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=a214d56e" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=7de72ccc" />
+  <img src="./assets/banner-dark.svg?v=a214d56e" alt="Srun Sochettra" width="100%" />
 </picture>
 <!--END:BANNER-->
 
