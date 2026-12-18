@@ -12,6 +12,12 @@
 <br/><sub><i>Junior software developer building full-stack, backend, AI, mobile, and embedded projects. Java, Spring Boot, PostgreSQL, React, and Next.js.</i></sub>
 <!--END:BIO-->
 
+<!-- Public-contributions ranking; badge updates upstream. -->
+<br />
+<a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/cambodia.md#srun-sochettra">
+  <img src="https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/cambodia/srun-sochettra.svg" alt="Cambodia GitHub public-contributions ranking" />
+</a>
+
 </div>
 
 <br />
