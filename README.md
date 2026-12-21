@@ -2,9 +2,9 @@
 
 <!--START:BANNER-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=ff7b5976" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=427c34b9" />
-  <img src="./assets/banner-dark.svg?v=ff7b5976" alt="Srun Sochettra" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=74b29f3e" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=ccd874ff" />
+  <img src="./assets/banner-dark.svg?v=74b29f3e" alt="Srun Sochettra" width="100%" />
 </picture>
 <!--END:BANNER-->
 
@@ -35,16 +35,16 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRUN-Sochettra&amp;theme=tokyonight&amp;hide_border=true&amp;layout=compact&amp;langs_count=8&amp;border_radius=8" alt="Top languages" />
 </picture></div>
 
-<div align="center"><img src="./assets/metrics-activity.svg?v=359844f2" alt="Activity" width="100%" /></div>
+<div align="center"><img src="./assets/metrics-activity.svg?v=f48d4f9d" alt="Activity" width="100%" /></div>
 
-<div align="center"><img src="./assets/metrics-social.svg?v=a8b7c877" alt="Stars and people" width="100%" /></div>
+<div align="center"><img src="./assets/metrics-social.svg?v=e8430abb" alt="Stars and people" width="100%" /></div>
 <!--END:WORK-->
 
 </details>
 
 <details>
 <summary>&nbsp;<b>STATS</b>&nbsp; <!--START:STATS_PREVIEW-->
-<sub>1,043 commits · past year</sub>
+<sub>1,037 commits · past year</sub>
 <!--END:STATS_PREVIEW--></summary>
 <br />
 
@@ -69,7 +69,7 @@
 <br />
 
 <!--START:LIFE-->
-<div align="center"><img src="./assets/metrics-anilist.svg?v=a114233d" alt="AniList" width="100%" /></div>
+<div align="center"><img src="./assets/metrics-anilist.svg?v=af9c8886" alt="AniList" width="100%" /></div>
 <!--END:LIFE-->
 
 </details>
