@@ -2,9 +2,9 @@
 
 <!--START:BANNER-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=6446cecf" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=224d01d4" />
-  <img src="./assets/banner-dark.svg?v=6446cecf" alt="Srun Sochettra" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=fd4d04cb" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=0eb14a4d" />
+  <img src="./assets/banner-dark.svg?v=fd4d04cb" alt="Srun Sochettra" width="100%" />
 </picture>
 <!--END:BANNER-->
 
@@ -24,7 +24,7 @@
 
 <details>
 <summary>&nbsp;<b>WORK</b>&nbsp; <!--START:WORK_PREVIEW-->
-<sub>last commit → srun-sochettra.github.io · TypeScript · 10d ago</sub>
+<sub>last commit → srun-sochettra.github.io · TypeScript · 11d ago</sub>
 <!--END:WORK_PREVIEW--></summary>
 <br />
 
