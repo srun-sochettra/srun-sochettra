@@ -2,9 +2,9 @@
 
 <!--START:BANNER-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=6236245d" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=7440a1ec" />
-  <img src="./assets/banner-dark.svg?v=6236245d" alt="Srun Sochettra" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=e625e1bf" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=db7d2299" />
+  <img src="./assets/banner-dark.svg?v=e625e1bf" alt="Srun Sochettra" width="100%" />
 </picture>
 <!--END:BANNER-->
 
@@ -37,7 +37,7 @@
 
 <div align="center"><img src="./assets/metrics-activity.svg?v=7e1aafd7" alt="Activity" width="100%" /></div>
 
-<div align="center"><img src="./assets/metrics-social.svg?v=ffde8af5" alt="Stars and people" width="100%" /></div>
+<div align="center"><img src="./assets/metrics-social.svg?v=3e32cdaa" alt="Stars and people" width="100%" /></div>
 <!--END:WORK-->
 
 </details>
@@ -69,7 +69,7 @@
 <br />
 
 <!--START:LIFE-->
-<div align="center"><img src="./assets/metrics-anilist.svg?v=96c88078" alt="AniList" width="100%" /></div>
+<div align="center"><img src="./assets/metrics-anilist.svg?v=87ef66ee" alt="AniList" width="100%" /></div>
 <!--END:LIFE-->
 
 </details>
