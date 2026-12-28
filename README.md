@@ -2,9 +2,9 @@
 
 <!--START:BANNER-->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=4d53ba7c" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=8f9beac2" />
-  <img src="./assets/banner-dark.svg?v=4d53ba7c" alt="Srun Sochettra" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=b1b63810" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=3bfecfaf" />
+  <img src="./assets/banner-dark.svg?v=b1b63810" alt="Srun Sochettra" width="100%" />
 </picture>
 <!--END:BANNER-->
 
@@ -37,14 +37,14 @@
 
 <div align="center"><img src="./assets/metrics-activity.svg?v=1f7c0bce" alt="Activity" width="100%" /></div>
 
-<div align="center"><img src="./assets/metrics-social.svg?v=d3181c61" alt="Stars and people" width="100%" /></div>
+<div align="center"><img src="./assets/metrics-social.svg?v=845855d6" alt="Stars and people" width="100%" /></div>
 <!--END:WORK-->
 
 </details>
 
 <details>
 <summary>&nbsp;<b>STATS</b>&nbsp; <!--START:STATS_PREVIEW-->
-<sub>1,337 commits · past year</sub>
+<sub>1,039 commits · past year</sub>
 <!--END:STATS_PREVIEW--></summary>
 <br />
 
@@ -69,7 +69,7 @@
 <br />
 
 <!--START:LIFE-->
-<div align="center"><img src="./assets/metrics-anilist.svg?v=9bacf235" alt="AniList" width="100%" /></div>
+<div align="center"><img src="./assets/metrics-anilist.svg?v=ddb26165" alt="AniList" width="100%" /></div>
 <!--END:LIFE-->
 
 </details>
